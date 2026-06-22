@@ -1,0 +1,15 @@
+﻿<h3>TicketCounter</h3>
+
+
+<p role="status">Compteur de tickets: @currentCount</p>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Augmenter</button>
+
+@code {
+    private int currentCount = 0;
+
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+}
